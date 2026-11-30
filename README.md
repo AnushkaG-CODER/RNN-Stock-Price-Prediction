@@ -57,4 +57,3 @@ This project predicts Google stock closing prices using historical time-series d
 ## Author
 
 Anushka Kiran Gundale  
-October (B)
